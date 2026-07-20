@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 60" fill="none">
+  <!-- Concept 4: The Frame — Bracket Wordmark -->
+  <!-- Left bracket -->
+  <path d="M 48 10 L 38 10 L 38 50 L 48 50" stroke="#1a1a1a" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+  <!-- Right bracket -->
+  <path d="M 312 10 L 322 10 L 322 50 L 312 50" stroke="#1a1a1a" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+  <text x="180" y="35" text-anchor="middle"
+        font-family="'Cormorant Garamond', 'Georgia', serif"
+        font-size="28" font-weight="500" letter-spacing="3" fill="#1a1a1a">
+    Ezriel
+  </text>
+  <text x="180" y="50" text-anchor="middle"
+        font-family="'Inter', 'Helvetica Neue', sans-serif"
+        font-size="9" font-weight="400" letter-spacing="6.5" fill="#1a1a1a" opacity="0.55">
+    JOURNALS
+  </text>
+</svg>
