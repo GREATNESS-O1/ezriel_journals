@@ -126,17 +126,29 @@ a {
   display: flex;
   align-items: center;
   flex-shrink: 0;
-  transition: opacity 0.3s ease;
+  transition: transform 0.3s ease;
   color: var(--clr-text);
+  gap: 1.15rem;
 }
 
 .nav__logo:hover {
-  opacity: 0.75;
+  transform: scale(1.02);
+}
+
+.nav__logo-emblem {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: contain;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  flex-shrink: 0;
 }
 
 .nav__logo-svg {
-  height: 77px;
+  height: 65px;
   width: auto;
+  flex-shrink: 0;
 }
 
 /* ─── Desktop Links ─── */
