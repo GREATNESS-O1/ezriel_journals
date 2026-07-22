@@ -1,0 +1,14 @@
+{
+  "name": "ezriel-journals",
+  "version": "1.0.0",
+  "description": "Ezriel Journals - Premium handcrafted journals for mindful writing",
+  "private": true,
+  "scripts": {
+    "build": "echo 'Static HTML site - no build step required'",
+    "lint": "echo 'No linter configured for static HTML'",
+    "test": "echo 'No tests configured'"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  }
+}
