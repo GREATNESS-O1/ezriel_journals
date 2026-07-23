@@ -250,5 +250,33 @@
 </section>
 </main>
 <script defer="" src="../javaScript/script.min.js"></script>
+<script>
+  document.querySelectorAll('.product-gallery__thumb').forEach(thumb => {
+    thumb.addEventListener('click', () => {
+      document.querySelectorAll('.product-gallery__thumb').forEach(t => t.classList.remove('is-active'));
+      thumb.classList.add('is-active');
+      const mainPic = document.querySelector('.product-gallery__main picture');
+      const thumbPic = thumb.querySelector('picture');
+      if (mainPic && thumbPic) {
+        const mainSource = mainPic.querySelector('source');
+        const thumbSource = thumbPic.querySelector('source');
+        const mainImg = mainPic.querySelector('img');
+        const thumbImg = thumbPic.querySelector('img');
+        if (mainSource && thumbSource) {
+          mainSource.srcset = thumbSource.srcset;
+          if (thumbSource.hasAttribute('sizes')) {
+            mainSource.setAttribute('sizes', thumbSource.getAttribute('sizes'));
+          }
+        }
+        if (mainImg && thumbImg) {
+          mainImg.src = thumbImg.src;
+          mainImg.alt = thumbImg.alt;
+          if (thumbImg.hasAttribute('width')) mainImg.setAttribute('width', thumbImg.getAttribute('width'));
+          if (thumbImg.hasAttribute('height')) mainImg.setAttribute('height', thumbImg.getAttribute('height'));
+        }
+      }
+    });
+  });
+</script>
 </body>
 </html>
